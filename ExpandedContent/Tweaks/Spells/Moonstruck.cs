@@ -165,20 +165,25 @@ namespace ExpandedContent.Tweaks.Spells {
                 bp.AddComponent<AbilityEffectRunAction>(c => {
                     c.SavingThrowType = SavingThrowType.Will;
                     c.Actions = Helpers.CreateActionList(
-                        new ContextActionApplyBuff() {
-                            m_Buff = MoonstruckBuff.ToReference<BlueprintBuffReference>(),
-                            UseDurationSeconds = false,
-                            DurationValue = new ContextDurationValue() {
-                                Rate = DurationRate.Rounds,
-                                BonusValue = new ContextValue() {
-                                    ValueType = ContextValueType.Rank,
-                                    ValueRank = AbilityRankType.DamageBonus
-                                },
-                                DiceType = DiceType.Zero,
-                                DiceCountValue = 0,
-                                m_IsExtendable = true
-                            },
-                            DurationSeconds = 0
+                        new ContextActionConditionalSaved() {
+                            Succeed = Helpers.CreateActionList(),
+                            Failed = Helpers.CreateActionList(
+                                new ContextActionApplyBuff() {
+                                    m_Buff = MoonstruckBuff.ToReference<BlueprintBuffReference>(),
+                                    UseDurationSeconds = false,
+                                    DurationValue = new ContextDurationValue() {
+                                        Rate = DurationRate.Rounds,
+                                        BonusValue = new ContextValue() {
+                                            ValueType = ContextValueType.Rank,
+                                            ValueRank = AbilityRankType.DamageBonus
+                                        },
+                                        DiceType = DiceType.Zero,
+                                        DiceCountValue = 0,
+                                        m_IsExtendable = true
+                                    },
+                                    DurationSeconds = 0
+                                }
+                            )
                         });
                 });
                 bp.AddComponent<ContextRankConfig>(c => {

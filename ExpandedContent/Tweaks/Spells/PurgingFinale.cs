@@ -632,7 +632,7 @@ namespace ExpandedContent.Tweaks.Spells {
             });
             var PurgingFinaleScroll = ItemTools.CreateScroll("ScrollOfPurgingFinale", Icon_ScrollOfPurgingFinale, PurgingFinale, 3, 7);
 
-            if (ModSettings.AddedContent.RetiredFeatures.IsDisabled("Purging and Reviving Finale Spells")) { return; }
+            if (ModSettings.AddedContent.RetiredFeatures.IsDisabled("Purging And Reviving Finale Spells")) { return; }
 
 
             VenderTools.AddScrollToLeveledVenders(PurgingFinaleScroll);

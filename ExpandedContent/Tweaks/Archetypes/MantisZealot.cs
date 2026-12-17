@@ -63,7 +63,7 @@ namespace ExpandedContent.Tweaks.Archetypes {
             var MantisAspectIcon = AssetLoader.LoadInternal("Skills", "Icon_MantisAspect.jpg");
 
             var MantisZealotArchetype = Helpers.CreateBlueprint<BlueprintArchetype>("MantisZealotArchetype", bp => {
-                bp.LocalizedName = Helpers.CreateString($"MantisZealotArchetype.Name", "Mantis Zealot");
+                bp.LocalizedName = Helpers.CreateString($"MantisZealotArchetype.Name", "Mantis Zealot (EC)");
                 bp.LocalizedDescription = Helpers.CreateString($"MantisZealotArchetype.Description", "Among the Red Mantis worshipers of Achaekek, some hold such strong faith in their " +
                     "assassin god that they gain divine power. They forge themselves into perfect killers in honor of He Who Walks in Blood.These warpriests are a relatively recent addition " +
                     "to the Red Mantis arsenal, but in the few short decades they have served the assassins, they have quickly built a reputation for themselves as particularly fanatical " +
@@ -590,7 +590,7 @@ namespace ExpandedContent.Tweaks.Archetypes {
                     Helpers.LevelEntry(19, SacredReflexesFeature4),
                     Helpers.LevelEntry(20, MantisZealotSneakAttackFeature, AspectOfTheMantisFeature),
             };
-            if (ModSettings.AddedContent.RetiredFeatures.IsDisabled("Mantis Zealot and Achaekek deity")) {
+            if (ModSettings.AddedContent.RetiredFeatures.IsDisabled("Mantis Zealot And Achaekek Deity")) {
                 MantisZealotArchetype.m_HiddenInUI = true;
             }
 

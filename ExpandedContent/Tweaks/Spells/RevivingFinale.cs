@@ -138,7 +138,7 @@ namespace ExpandedContent.Tweaks.Spells {
 
 
 
-            if (ModSettings.AddedContent.RetiredFeatures.IsDisabled("Purging and Reviving Finale Spells")) { return; }
+            if (ModSettings.AddedContent.RetiredFeatures.IsDisabled("Purging And Reviving Finale Spells")) { return; }
 
             VenderTools.AddScrollToLeveledVenders(RevivingFinaleScroll);
             RevivingFinale.AddToSpellList(SpellTools.SpellList.BardSpellList, 3);

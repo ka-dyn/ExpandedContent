@@ -27,6 +27,7 @@ using Kingmaker.UnitLogic.Buffs.Blueprints;
 using Kingmaker.UnitLogic.FactLogic;
 using Kingmaker.UnitLogic.Mechanics;
 using Kingmaker.UnitLogic.Mechanics.Actions;
+using Kingmaker.UnitLogic.Mechanics.Components;
 using Kingmaker.UnitLogic.Mechanics.Conditions;
 using Kingmaker.UnitLogic.Mechanics.Properties;
 using Kingmaker.Utility;
@@ -2924,6 +2925,23 @@ namespace ExpandedContent.Tweaks.Classes.DrakeClass {
             LightArmorProficiency.AddComponent<PrerequisiteNoFeature>(c => { c.m_Feature = DrakeCompanionSlotFeature.ToReference<BlueprintFeatureReference>(); c.HideInUI = true; });
             MediumArmorProficiency.AddComponent<PrerequisiteNoFeature>(c => { c.m_Feature = DrakeCompanionSlotFeature.ToReference<BlueprintFeatureReference>(); c.HideInUI = true; });
             HeavyArmorProficiency.AddComponent<PrerequisiteNoFeature>(c => { c.m_Feature = DrakeCompanionSlotFeature.ToReference<BlueprintFeatureReference>(); c.HideInUI = true; });
+            #endregion
+            #region Item Compat
+            var LizardTailFeatureActions = Resources.GetBlueprint<BlueprintFeature>("036d7e6bf5c14defa8fd90fd83a15e15").GetComponent<AddFactContextActions>();
+            LizardTailFeatureActions.Activated.Actions.OfType<Conditional>().FirstOrDefault().ConditionsChecker.Conditions =
+                    LizardTailFeatureActions.Activated.Actions.OfType<Conditional>().FirstOrDefault().ConditionsChecker.Conditions.AppendToArray(
+                        new ContextConditionHasFact() {
+                            Not = false,
+                            m_Fact = DrakeCompanionClassProgression.ToReference<BlueprintUnitFactReference>()
+                        }
+                     );
+            LizardTailFeatureActions.NewRound.Actions.OfType<Conditional>().FirstOrDefault().ConditionsChecker.Conditions =
+                         LizardTailFeatureActions.NewRound.Actions.OfType<Conditional>().FirstOrDefault().ConditionsChecker.Conditions.AppendToArray(
+                             new ContextConditionHasFact() {
+                                 Not = false,
+                                 m_Fact = DrakeCompanionClassProgression.ToReference<BlueprintUnitFactReference>()
+                             }
+                          );
             #endregion
 
             DrakeCompanionClassProgression.m_Classes = new BlueprintProgression.ClassWithLevel[] {

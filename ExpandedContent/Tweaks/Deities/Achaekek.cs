@@ -239,7 +239,7 @@ namespace ExpandedContent.Tweaks.Deities {
             });
 
 
-            if (ModSettings.AddedContent.RetiredFeatures.IsDisabled("Mantis Zealot and Achaekek deity")) {
+            if (ModSettings.AddedContent.RetiredFeatures.IsDisabled("Mantis Zealot And Achaekek Deity")) {
                 AchaekekFeature.LazyLock();
             }
 
