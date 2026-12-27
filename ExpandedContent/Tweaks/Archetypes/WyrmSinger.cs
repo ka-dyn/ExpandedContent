@@ -49,6 +49,8 @@ namespace ExpandedContent.Tweaks.Archetypes {
             var SongOfTheFallenFeature = Resources.GetBlueprint<BlueprintFeature>("9fc5d126524dbc84a90b1856707e2d87");
             var BloodragerBloodlineSelection = Resources.GetBlueprint<BlueprintFeatureSelection>("62b33ac8ceb18dd47ad4c8f06849bc01");
             var InspiredRageAllyToggleSwitchBuff = Resources.GetBlueprint<BlueprintBuff>("9fd2dd27d838f0049ab56e9da3508b25");
+            var DivaStyleBuff = Resources.GetBlueprint<BlueprintBuff>("a7565b8970644577a160642da630bfe7");
+            var DivaStyleFreeFeintBuff = Resources.GetBlueprint<BlueprintBuff>("67c9b158d7eb470ba2250109c20434cc");
             var FormOfTheDragon1BlackBuff = Resources.GetBlueprint<BlueprintBuff>("268fafac0a5b78c42a58bd9c1ae78bcf");
             var FormOfTheDragon1BlueBuff = Resources.GetBlueprint<BlueprintBuff>("b117bc8b41735924dba3fb23318f39ff");
             var FormOfTheDragon1BrassBuff = Resources.GetBlueprint<BlueprintBuff>("17d330af03f5b3042a4417ab1d45e484");
@@ -1964,6 +1966,41 @@ namespace ExpandedContent.Tweaks.Archetypes {
                     c.SpendType = ActivatableAbilityResourceLogic.ResourceSpendType.NewRound;
                     c.m_RequiredResource = RagingSongResource;
                 });
+                bp.AddComponent<AddTriggerOnActivationChanged>(c => {
+                    c.m_Stage = AddTriggerOnActivationChanged.Stage.OnSwitchOn;
+                    c.m_ActionList = Helpers.CreateActionList(
+                        new Conditional() {
+                            ConditionsChecker = new ConditionsChecker() {
+                                Conditions = new Condition[] {
+                                    new ContextConditionCasterHasFact() {
+                                        m_Fact = DivaStyleBuff.ToReference<BlueprintUnitFactReference>(),
+                                        Not = false
+                                    }
+                                }
+                            },
+                            IfTrue = Helpers.CreateActionList(
+                               new ContextActionApplyBuff() {
+                                   m_Buff = DivaStyleFreeFeintBuff.ToReference<BlueprintBuffReference>(),
+                                   Permanent = false,
+                                   UseDurationSeconds = false,
+                                   DurationValue = new ContextDurationValue() {
+                                       Rate = DurationRate.Rounds,
+                                       DiceType = DiceType.Zero,
+                                       DiceCountValue = 0,
+                                       BonusValue = 1,
+                                       m_IsExtendable = true
+                                   },
+                                   IsFromSpell = false,
+                                   IsNotDispelable = false,
+                                   ToCaster = true,
+                                   AsChild = true,
+                                   IgnoreParentContext = false
+                               }
+                               ),
+                            IfFalse = Helpers.CreateActionList()
+                        }
+                        );
+                });
                 bp.Group = ActivatableAbilityGroup.BardicPerformance;
                 bp.WeightInGroup = 1;
                 bp.IsOnByDefault = false;
@@ -3085,6 +3122,41 @@ namespace ExpandedContent.Tweaks.Archetypes {
                 bp.AddComponent<ActivatableAbilityResourceLogic>(c => {
                     c.SpendType = ActivatableAbilityResourceLogic.ResourceSpendType.NewRound;
                     c.m_RequiredResource = RagingSongResource;
+                });
+                bp.AddComponent<AddTriggerOnActivationChanged>(c => {
+                    c.m_Stage = AddTriggerOnActivationChanged.Stage.OnSwitchOn;
+                    c.m_ActionList = Helpers.CreateActionList(
+                        new Conditional() {
+                            ConditionsChecker = new ConditionsChecker() {
+                                Conditions = new Condition[] {
+                                    new ContextConditionCasterHasFact() {
+                                        m_Fact = DivaStyleBuff.ToReference<BlueprintUnitFactReference>(),
+                                        Not = false
+                                    }
+                                }
+                            },
+                            IfTrue = Helpers.CreateActionList(
+                               new ContextActionApplyBuff() {
+                                   m_Buff = DivaStyleFreeFeintBuff.ToReference<BlueprintBuffReference>(),
+                                   Permanent = false,
+                                   UseDurationSeconds = false,
+                                   DurationValue = new ContextDurationValue() {
+                                       Rate = DurationRate.Rounds,
+                                       DiceType = DiceType.Zero,
+                                       DiceCountValue = 0,
+                                       BonusValue = 1,
+                                       m_IsExtendable = true
+                                   },
+                                   IsFromSpell = false,
+                                   IsNotDispelable = false,
+                                   ToCaster = true,
+                                   AsChild = true,
+                                   IgnoreParentContext = false
+                               }
+                               ),
+                            IfFalse = Helpers.CreateActionList()
+                        }
+                        );
                 });
                 bp.Group = ActivatableAbilityGroup.BardicPerformance;
                 bp.WeightInGroup = 1;
