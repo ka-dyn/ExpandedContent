@@ -70,7 +70,7 @@ New Features
 New Animal Companions
 
 - Wolverine (Rideable)
-- Web Tyrant Spider
+- Web Tyrant Spider (Rideable)
 - Giant Fly (Uses Giant Mosquito stats)
 
 New Plant Companions
