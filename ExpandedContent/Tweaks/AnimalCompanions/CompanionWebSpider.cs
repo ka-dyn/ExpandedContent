@@ -281,7 +281,6 @@ namespace ExpandedContent.Tweaks.AnimalCompanions {
                 bp.m_AddFacts = new BlueprintUnitFactReference[] {
                     CompanionUpdateWebSpiderFeature.ToReference<BlueprintUnitFactReference>(),
                     TripDefenceEightLegs.ToReference<BlueprintUnitFactReference>(),
-                    UnmountableFeature.ToReference<BlueprintUnitFactReference>(),
                     CompanionWebSpiderWebFeature.ToReference<BlueprintUnitFactReference>(),
                     SpiderWebImmunity.ToReference<BlueprintUnitFactReference>(),
                     AnimalCompanionSlotFeature.ToReference<BlueprintUnitFactReference>()
@@ -304,8 +303,7 @@ namespace ExpandedContent.Tweaks.AnimalCompanions {
                     "otherwise unaffected. If the save fails, the creature gains the grappled condition, but can break free by making a {g|Encyclopedia:Combat_Maneuvers}combat maneuver{/g} {g|Encyclopedia:Check}check{/g}" +
                     ", {g|Encyclopedia:Athletics}Athletics check{/g}, or {g|Encyclopedia:Mobility}Mobility check{/g} as a {g|Encyclopedia:Standard_Actions}standard action{/g} against the {g|Encyclopedia:DC}DC{/g} of this " +
                     "ability. The entire area of the web is considered difficult terrain. Anyone moving through the webs must make a Reflex save each {g|Encyclopedia:Combat_Round}round{/g}. Creatures that fail lose their " +
-                    "movement and become grappled in the first square of webbing that they enter. Spiders are immune to this ability." +
-                    "\nThis animal companion can't be used as a mount.");
+                    "movement and become grappled in the first square of webbing that they enter. Spiders are immune to this ability.");
                 bp.m_Icon = AnimalCompanionFeatureCentipede.m_Icon;
                 bp.AddComponent<AddPet>(c => {
                     c.Type = PetType.AnimalCompanion;

@@ -481,6 +481,7 @@
     <Compile Include="Tweaks\Miscellaneous\MountPatches\CopperDragonMountPatch.cs" />
     <Compile Include="Tweaks\Miscellaneous\MountPatches\BronzeDragonMountPatch.cs" />
     <Compile Include="Tweaks\Miscellaneous\MountPatches\BrassDragonMountPatch.cs" />
+    <Compile Include="Tweaks\Miscellaneous\MountPatches\WebSpiderMountPatch.cs" />
     <Compile Include="Tweaks\Miscellaneous\MountPatches\WhiteDragonMountPatch.cs" />
     <Compile Include="Tweaks\Miscellaneous\MountPatches\RedDragonMountPatch .cs" />
     <Compile Include="Tweaks\Miscellaneous\MountPatches\GreenDragonMountPatch.cs" />

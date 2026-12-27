@@ -50,12 +50,10 @@ namespace ExpandedContent.Tweaks.Miscellaneous.MountPatches {
             offsets.LeftKneeIkTarget = MountTools.CreateMountBone(view.Pelvis.FindChildRecursive("Locator_Torso_Upper_01"),
                 "LeftKnee",
                 new Vector3(-0.35f, 0.06f, 0.35f),
-                //new Vector3(0f, 0f, 149.1742f));
                 new Vector3(0f, 0f, 0f));
             offsets.RightKneeIkTarget = MountTools.CreateMountBone(view.Pelvis.FindChildRecursive("Locator_Torso_Upper_01"),
                 "RightKnee",
                 new Vector3(-0.35f, 0.06f, -0.35f),
-                //new Vector3(0f, 0f, 337.0312f));
                 new Vector3(0f, 0f, 0f));
 
             offsets.Hands = MountTools.CreateMountBone(view.Pelvis.FindChildRecursive("Locator_Head_00"),
