@@ -46,7 +46,7 @@ namespace ExpandedContent.Tweaks.Deities {
                     "\nHoly Symbol: Rune-covered spire   " +
                     "\nSacred Animal: Guard dog   " +
                     "\nSoralyon's handsome form is formed from living marble. Mortal art depicts Soralyon in numerous different shades, from white to rose red, " +
-                    "blue, or green, but his true form is of the purest black marble, which always glimmers softly as iflit from within. Those who guard ancient " +
+                    "blue, or green, but his true form is of the purest black marble, which always glimmers softly as if lit from within. Those who guard ancient " +
                     "sites, particularly as selfappointed guardians, pray to Soralyon for the strength and perseverance to carry out their grave tasks, and Soralyon " +
                     "and his agents are constantly on guard against those who would defile sacred monuments. While the Mystic Angel sometimes favors researchers who " +
                     "show prudence and strong moral fiber, his agents quickly intercede when a mortal seeks to uncover, however unwittingly, a dangerous monument or " +

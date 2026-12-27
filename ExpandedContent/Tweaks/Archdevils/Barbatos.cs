@@ -58,7 +58,7 @@ namespace ExpandedContent.Tweaks.Archdevils {
                     "the Promised Land. As Barbatos possesses uncanny knowledge of seemingly all that happens within his realm, legends tell of mortals who venture to Avernus to treat with him " +
                     "for the release of loved ones’ souls. Often the Lord of the First consents, but never without seeking a damning price, and rarely is what the archfiend releases not " +
                     "returned to him multiple fold. It is said that Barbatos can see into the Material Plane through any representation of his sigil, can hear 21 words spoken after his name, " +
-                    "and knows the languages of all beasts. When called upon by desperate souls, he delights in sending servants to offer just enough lore or out-ofcontext information for a " +
+                    "and knows the languages of all beasts. When called upon by desperate souls, he delights in sending servants to offer just enough lore or out-of-context information for a " +
                     "mortal to make her situation all the more hopeless. When he appears on the mortal realm he typically takes the shape of a heavily cloaked hermit or a woodland creature " +
                     "with a long, strange beard. In any guise he always retains some vestige of his natural form, by which the wary might recognize him.");
                 bp.m_Icon = BarbatosIcon;

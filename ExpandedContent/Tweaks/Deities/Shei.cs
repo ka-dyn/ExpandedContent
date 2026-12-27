@@ -57,7 +57,7 @@ namespace ExpandedContent.Tweaks.Deities {
                     "in search of enlightenment, parents of small children, mothers about to bring life into the world, and teachers helping their students " +
                     "blossom all pay homage to Shei. The elderly feel particularly drawn to Shei, knowing that the Ibis Matron understands the weight of their " +
                     "long lives. Those who force others to hew to an uncomfortable mold rouse the wrathful judgment of Shei, as do fiends who corrupt mortals " +
-                    "and rob them of their potential. The Ibis Matron has an esp ecial hatred for belier devils and their ilk. Evil creatures that weaken their " +
+                    "and rob them of their potential. The Ibis Matron has an especial hatred for belier devils and their ilk. Evil creatures that weaken their " +
                     "victims through negative energy-particularly ones that cause premature aging, such as ghosts-also bear the brunt of Shei's glorious anger.");
                 bp.m_Icon = SheiIcon;
                 bp.Ranks = 1;

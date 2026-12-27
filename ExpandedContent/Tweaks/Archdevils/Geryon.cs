@@ -54,7 +54,7 @@ namespace ExpandedContent.Tweaks.Archdevils {
                     "cunning might easily mistake him for but some terrible guardian or Hellspawn giant of Stygia’s endless morass. While the impression bears true, such is but " +
                     "a facet of the menace posed by he who is known as the Serpent, the Source of Lies, and the Wild Beast. Geryon’s mere existence profanes the will of the " +
                     "multiverse, and he reigns as lord of all heresies and impossible knowledge. A being of terrifying contradictions, Geryon possesses the cunning and intelligence " +
-                    "to craft f lawlessly elaborate lies, along with a body capable of bringing whole nations to ruin.For all of his trickery, though, few things in the multiverse " +
+                    "to craft flawlessly elaborate lies, along with a body capable of bringing whole nations to ruin. For all of his trickery, though, few things in the multiverse " +
                     "prove more ironclad than the rarely given word of Geryon, for the Source of Lies knows without truth there can be no deception. To this end, the Lord of " +
                     "the Fifth commands legions of osyluths, ordering them to scour Hell and the mortal plane for the greatest secrets they can find. Considering the reports " +
                     "of each, he warps the fulcrum of the most fascinating secrets and, upon the deafening whispers of the Horn of Lies, releases them back to the proper minds, " +

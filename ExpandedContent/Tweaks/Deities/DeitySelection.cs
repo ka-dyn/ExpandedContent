@@ -528,8 +528,8 @@ namespace ExpandedContent.Tweaks.Deities {
                     "of souls, they left behind a power vacuum. The fey were like children abandoned by their parents, and like those children, " +
                     "they fought and despaired, tormenting each other in hopes that an authority would appear to make them stop." +
                     "Into this void stepped the realm’s most powerful remaining residents, creatures that might as well have been gods " +
-                    "in the minds of the average fey.Seeking all the same boons that had drawn them to the faith of the original gods—safety, " +
-                    "belonging, knowledge, power—the common people not only served these great beings, but worshiped them.In time, these powerful " +
+                    "in the minds of the average fey. Seeking all the same boons that had drawn them to the faith of the original gods—safety, " +
+                    "belonging, knowledge, power—the common people not only served these great beings, but worshiped them. In time, these powerful " +
                     "fey learned the trick of granting spells to their worshipers, and thus the Eldest became gods in truth.");
                 bp.m_Icon = TheEldestIcon;
                 bp.m_AllFeatures = new BlueprintFeatureReference[] {

@@ -37,7 +37,7 @@ namespace ExpandedContent.Tweaks.Deities {
                 bp.SetDescription("\nTitles: Rillsong   " +
                     "\nAlignment: Chaotic Good   " +
                     "\nAreas of Concern: Natural music, Rapids, Waterfalls   " +
-                    "\nDomains: Chaos, Good, Scalykind , Water   " +
+                    "\nDomains: Chaos, Good, Scalykind, Water   " +
                     "\nSubdomains: Azata, Flotsam, Revelry, Rivers   " +
                     "\nFavoured Weapon: Whip (Trident)   " +
                     "\nHoly Symbol: Water from wood pipe   " +

@@ -43,7 +43,7 @@ namespace ExpandedContent.Tweaks.Deities {
                 bp.SetDescription("\nTitles: Guardian of the Tomb   " +
                     "\nAlignment: Lawful Neutral   " +
                     "\nAreas of Concern: Burial, The Dead, Funeral Rites, Mummification, Tombs   " +
-                    "\nDomains: Death, Earth, Law, Protection , Repose   " +
+                    "\nDomains: Death, Earth, Law, Protection, Repose   " +
                     "\nSubdomains: Ancestors, Defense, Inevitable, Metal, Purity, Souls   " +
                     "\nFavoured Weapon: Flail   " +
                     "\nHoly Symbol: Black Jackal Head   " +

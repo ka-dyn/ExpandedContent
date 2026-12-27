@@ -39,7 +39,7 @@ namespace ExpandedContent.Tweaks.TheEldest {
                 bp.SetDescription("\nTitles: The Water Lord, Serpent King, The World Serpent, The Father of Dragons   " +
                     "\nAlignment: Chaotic Evil   " +
                     "\nAreas of Concern: Linnorms, Oceans, Spirals   " +
-                    "\nDomains: Chaos, Evil, Scalykind , Water   " +
+                    "\nDomains: Chaos, Evil, Scalykind, Water   " +
                     "\nSubdomains: Ancestors, Dragon, Oceans, Venom   " +
                     "\nFavoured Weapon: Whip (Trident)   " +
                     "\nHoly Symbol: Blue ouroboros   " +
